@@ -1,0 +1,4 @@
+# Not needed on Vercel (static files + api/ only), and shouldn't be public
+server.js
+README.md
+data/
