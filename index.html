@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sid Naoman — Full Stack Engineer</title>
+  <meta name="description" content="Full stack engineer building fast, reliable products end to end — from database schema to pixel-perfect UI." />
+  <meta name="theme-color" content="#0a0a0b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" aria-label="Home">
+      <span class="logo-mark">SN</span>
+      <span class="logo-text">Sid Naoman</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">Info</a>
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-light magnetic">Résumé <span class="arrow">↗</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#about">Info</a>
+    <a href="#stack">Stack</a>
+    <a href="#projects">Projects</a>
+    <a href="#cases">Case Studies</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO: lamp-lit desk ============ -->
+    <section class="hero" id="hero">
+      <div class="scene">
+        <img class="shot shot-off" src="assets/desk-off.jpg" alt="" width="1672" height="941" />
+        <img class="shot shot-on" src="assets/desk-on.jpg" alt="A desk at night lit by a warm lamp, with code on the monitor" width="1672" height="941" fetchpriority="high" />
+        <pre class="screen-code" aria-hidden="true"><code id="code"></code></pre>
+        <button class="hot hot-lamp" type="button" aria-pressed="true" aria-label="Turn the desk lamp off"></button>
+        <button class="hot cord" type="button" aria-pressed="true" aria-label="Turn the desk lamp off"><span class="cord-label">Pull</span></button>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <p class="status reveal"><span class="dot"></span><span>Open to work · Lahore, Pakistan · <span id="heroTime">--:--</span></span></p>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Hi,</span> <span class="word">I'm</span></span>
+          <span class="line"><span class="word">Sid.</span></span>
+        </h1>
+        <p class="hero-sub reveal" data-delay="500">I build the systems behind SaaS and fintech products.</p>
+        <p class="hero-desc reveal" data-delay="600">Production web platforms owned end to end: the database schema, the APIs, the AWS setup they run on and the interface people use every day.</p>
+        <div class="hero-ctas reveal" data-delay="700">
+          <a href="#projects" class="btn btn-accent magnetic">See my work</a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Open my résumé</a>
+        </div>
+        <ul class="hero-tech reveal" data-delay="800">
+          <li>React</li><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>AWS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React</span><b>✦</b><span>Next.js</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Node.js</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>GraphQL</span><b>✦</b><span>AWS</span><b>✦</b><span>Docker</span><b>✦</b><span>Redis</span><b>✦</b><span>Go</span><b>✦</b>
+        <span>React</span><b>✦</b><span>Next.js</span><b>✦</b><span>TypeScript</span><b>✦</b><span>Node.js</span><b>✦</b><span>PostgreSQL</span><b>✦</b><span>GraphQL</span><b>✦</b><span>AWS</span><b>✦</b><span>Docker</span><b>✦</b><span>Redis</span><b>✦</b><span>Go</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT / INFO ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">01 — Info</span>
+          <h2 class="section-title reveal-text">Engineer by trade, <em>product thinker</em> by habit.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="portrait reveal-clip">
+            <div class="portrait-inner">
+              <span class="portrait-initials parallax" data-speed="-0.08">AR</span>
+              <div class="portrait-ring"></div>
+            </div>
+            <div class="portrait-tag">
+              <span class="dot"></span> Based in Lisbon · Working worldwide
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="lead reveal">
+              I'm Alex — a full stack engineer who cares about the whole picture: the query plan
+              <em>and</em> the hover state. I've led engineering at two venture-backed startups and
+              helped teams at larger companies ship faster without breaking things.
+            </p>
+            <p class="reveal">
+              My sweet spot is taking a fuzzy idea to a production system: shaping the data model,
+              designing clean APIs, and building interfaces that are fast, accessible and a little
+              delightful. I write tests, I write docs, and I like leaving codebases better than I found them.
+            </p>
+
+            <dl class="facts">
+              <div class="reveal"><dt>Focus</dt><dd>SaaS platforms, dashboards, APIs</dd></div>
+              <div class="reveal"><dt>Approach</dt><dd>Type-safe, tested, observable</dd></div>
+              <div class="reveal"><dt>Languages</dt><dd>English, Spanish, Portuguese</dd></div>
+              <div class="reveal"><dt>Timezone</dt><dd>UTC+0 · overlap with US &amp; EU</dd></div>
+            </dl>
+
+            <div class="timeline">
+              <h3 class="mini-title reveal">Experience</h3>
+              <ol>
+                <li class="reveal">
+                  <span class="t-year">2023 — Now</span>
+                  <div><strong>Independent</strong><span>Full stack consultant for startups &amp; scale-ups</span></div>
+                </li>
+                <li class="reveal">
+                  <span class="t-year">2020 — 2023</span>
+                  <div><strong>Lead Engineer, Ledgerly</strong><span>Fintech platform, team of 9, Series A → C</span></div>
+                </li>
+                <li class="reveal">
+                  <span class="t-year">2018 — 2020</span>
+                  <div><strong>Senior Developer, Northwind Labs</strong><span>Logistics SaaS, real-time tracking</span></div>
+                </li>
+                <li class="reveal">
+                  <span class="t-year">2016 — 2018</span>
+                  <div><strong>Developer, Pixel &amp; Co.</strong><span>Agency work for 30+ clients</span></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow reveal">02 — Stack</span>
+            <h2 class="section-title reveal-text">Tools I reach for, <em>every layer</em> of the stack.</h2>
+          </div>
+          <p class="section-intro reveal">Boring where it matters, modern where it pays off. I pick tools for the team and the problem — not the hype cycle.</p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal" data-delay="0">
+            <div class="stack-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 21h10"/></svg>
+            </div>
+            <h3>Frontend</h3>
+            <p>Interfaces that are fast, accessible and easy to change.</p>
+            <ul class="skills">
+              <li><span>React / Next.js</span><i style="--v:95%"></i></li>
+              <li><span>TypeScript</span><i style="--v:95%"></i></li>
+              <li><span>Tailwind / CSS</span><i style="--v:90%"></i></li>
+              <li><span>Framer Motion / GSAP</span><i style="--v:80%"></i></li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" data-delay="100">
+            <div class="stack-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+            </div>
+            <h3>Backend</h3>
+            <p>APIs and services that are predictable under load.</p>
+            <ul class="skills">
+              <li><span>Node.js / NestJS</span><i style="--v:94%"></i></li>
+              <li><span>GraphQL / REST / tRPC</span><i style="--v:90%"></i></li>
+              <li><span>Go</span><i style="--v:75%"></i></li>
+              <li><span>Python / FastAPI</span><i style="--v:78%"></i></li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" data-delay="200">
+            <div class="stack-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+            </div>
+            <h3>Data</h3>
+            <p>Schemas that age well and queries that stay fast.</p>
+            <ul class="skills">
+              <li><span>PostgreSQL</span><i style="--v:92%"></i></li>
+              <li><span>Redis</span><i style="--v:85%"></i></li>
+              <li><span>Prisma / Drizzle</span><i style="--v:88%"></i></li>
+              <li><span>Kafka / queues</span><i style="--v:72%"></i></li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal" data-delay="300">
+            <div class="stack-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 7.9H7z"/></svg>
+            </div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Shipping daily with confidence, and sleeping at night.</p>
+            <ul class="skills">
+              <li><span>AWS / Vercel</span><i style="--v:88%"></i></li>
+              <li><span>Docker / Kubernetes</span><i style="--v:82%"></i></li>
+              <li><span>CI/CD · GitHub Actions</span><i style="--v:90%"></i></li>
+              <li><span>Observability · OTel</span><i style="--v:80%"></i></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="tool-cloud reveal">
+          <span>Vitest</span><span>Playwright</span><span>Storybook</span><span>Figma</span><span>Stripe</span><span>Terraform</span><span>Supabase</span><span>Elasticsearch</span><span>WebSockets</span><span>OpenAI / LLM APIs</span><span>Sentry</span><span>Grafana</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow reveal">03 — Projects</span>
+            <h2 class="section-title reveal-text">Selected work, <em>shipped</em> and running.</h2>
+          </div>
+          <div class="filters reveal" role="tablist" aria-label="Filter projects">
+            <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter" data-filter="saas" role="tab" aria-selected="false">SaaS</button>
+            <button class="filter" data-filter="api" role="tab" aria-selected="false">API</button>
+            <button class="filter" data-filter="ai" role="tab" aria-selected="false">AI</button>
+          </div>
+        </div>
+
+        <div class="projects">
+          <article class="project reveal" data-cat="saas">
+            <div class="project-visual tilt" style="--g1:#ffb35c;--g2:#4a2a12">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body dash">
+                  <div class="m-side"></div>
+                  <div class="m-main">
+                    <div class="m-row"><b></b><b></b><b></b></div>
+                    <div class="m-chart"><span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span><span style="--h:80%"></span><span style="--h:70%"></span><span style="--h:95%"></span><span style="--h:85%"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Ledgerly Dashboard</h3>
+                <p>Real-time finance ops platform for 1,200+ SMBs.</p>
+              </div>
+              <span class="year">2023</span>
+            </div>
+            <ul class="tags"><li>Next.js</li><li>NestJS</li><li>PostgreSQL</li><li>AWS</li></ul>
+          </article>
+
+          <article class="project reveal" data-cat="api" data-delay="100">
+            <div class="project-visual tilt" style="--g1:#7c5cff;--g2:#1b1440">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body code">
+                  <p><em>GET</em> /v2/shipments/:id</p>
+                  <p class="c-dim">{</p>
+                  <p>&nbsp;&nbsp;"status": <s>"in_transit"</s>,</p>
+                  <p>&nbsp;&nbsp;"eta": <s>"2026-12-18"</s>,</p>
+                  <p>&nbsp;&nbsp;"latency_ms": <u>23</u></p>
+                  <p class="c-dim">}</p>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Northwind Tracking API</h3>
+                <p>Public logistics API handling 40M requests/day.</p>
+              </div>
+              <span class="year">2022</span>
+            </div>
+            <ul class="tags"><li>Go</li><li>gRPC</li><li>Redis</li><li>Kafka</li></ul>
+          </article>
+
+          <article class="project reveal" data-cat="ai">
+            <div class="project-visual tilt" style="--g1:#ff7a59;--g2:#3a1208">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body chat">
+                  <div class="bubble me"></div>
+                  <div class="bubble"></div>
+                  <div class="bubble short"></div>
+                  <div class="bubble me short"></div>
+                  <div class="input-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Scribe AI</h3>
+                <p>AI support copilot cutting ticket time by 46%.</p>
+              </div>
+              <span class="year">2025</span>
+            </div>
+            <ul class="tags"><li>React</li><li>Python</li><li>pgvector</li><li>LLM APIs</li></ul>
+          </article>
+
+          <article class="project reveal" data-cat="saas" data-delay="100">
+            <div class="project-visual tilt" style="--g1:#38bdf8;--g2:#0b2a3d">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body kanban">
+                  <div class="col"><b></b><b></b><b class="s"></b></div>
+                  <div class="col"><b></b><b class="s"></b></div>
+                  <div class="col"><b class="s"></b><b></b><b></b><b class="s"></b></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Crewboard</h3>
+                <p>Collaborative project tool with live multiplayer editing.</p>
+              </div>
+              <span class="year">2024</span>
+            </div>
+            <ul class="tags"><li>React</li><li>WebSockets</li><li>CRDTs</li><li>Supabase</li></ul>
+          </article>
+
+          <article class="project reveal" data-cat="api">
+            <div class="project-visual tilt" style="--g1:#f5d76e;--g2:#3a2f05">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body pay">
+                  <div class="card-ui"><i></i><b></b></div>
+                  <div class="lines"><b></b><b></b><b class="s"></b></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Tollgate Payments</h3>
+                <p>Usage-based billing engine on top of Stripe.</p>
+              </div>
+              <span class="year">2024</span>
+            </div>
+            <ul class="tags"><li>Node.js</li><li>Stripe</li><li>tRPC</li><li>Temporal</li></ul>
+          </article>
+
+          <article class="project reveal" data-cat="ai" data-delay="100">
+            <div class="project-visual tilt" style="--g1:#f472b6;--g2:#3b0a26">
+              <div class="mock">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body search">
+                  <div class="search-box"></div>
+                  <div class="res"><i></i><b></b></div>
+                  <div class="res"><i></i><b></b></div>
+                  <div class="res"><i></i><b class="s"></b></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Atlas Search</h3>
+                <p>Semantic search across 8M docs, sub-100ms p95.</p>
+              </div>
+              <span class="year">2025</span>
+            </div>
+            <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>Elastic</li><li>Embeddings</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASE STUDIES ============ -->
+    <section class="section section-alt" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal">04 — Case Studies</span>
+          <h2 class="section-title reveal-text">How the work <em>actually</em> gets done.</h2>
+        </div>
+
+        <article class="case">
+          <aside class="case-sticky">
+            <span class="case-num">01</span>
+            <h3 class="case-title">Ledgerly: rebuilding a fintech core without downtime</h3>
+            <ul class="case-info">
+              <li><span>Role</span>Lead Engineer</li>
+              <li><span>Timeline</span>9 months</li>
+              <li><span>Team</span>9 engineers</li>
+            </ul>
+            <div class="case-progress"><span></span></div>
+          </aside>
+
+          <div class="case-steps">
+            <div class="case-step reveal">
+              <span class="step-label">The challenge</span>
+              <p>A monolith built in a hurry was buckling at 10× growth. Month-end reconciliation took 14 hours, deploys were weekly and nerve-wracking, and the dashboard took 6 seconds to load.</p>
+            </div>
+            <div class="case-step reveal">
+              <span class="step-label">The approach</span>
+              <p>Strangler-fig migration: we carved out ledger, reporting and notifications into services behind a shared GraphQL gateway, moved heavy jobs to event-driven queues, and shipped behind feature flags with shadow traffic to verify parity.</p>
+              <div class="arch">
+                <span>Next.js</span><i>→</i><span>GraphQL Gateway</span><i>→</i><span>Ledger svc</span><i>→</i><span>Postgres</span>
+              </div>
+            </div>
+            <div class="case-step reveal">
+              <span class="step-label">The results</span>
+              <div class="metrics">
+                <div><strong data-count="92" data-suffix="%">0</strong><span>Faster reconciliation</span></div>
+                <div><strong data-count="0.8" data-decimals="1" data-suffix="s">0</strong><span>Dashboard load (from 6s)</span></div>
+                <div><strong data-count="30" data-suffix="×">0</strong><span>More deploys per week</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <aside class="case-sticky">
+            <span class="case-num">02</span>
+            <h3 class="case-title">Scribe AI: from prototype to paying customers in 12 weeks</h3>
+            <ul class="case-info">
+              <li><span>Role</span>Founding Engineer</li>
+              <li><span>Timeline</span>12 weeks</li>
+              <li><span>Team</span>3 people</li>
+            </ul>
+            <div class="case-progress"><span></span></div>
+          </aside>
+
+          <div class="case-steps">
+            <div class="case-step reveal">
+              <span class="step-label">The challenge</span>
+              <p>The founders had a promising demo and a waitlist — but no product. Answers were slow, sometimes wrong, and there was no way to integrate with the helpdesks customers actually used.</p>
+            </div>
+            <div class="case-step reveal">
+              <span class="step-label">The approach</span>
+              <p>Built a retrieval pipeline over each customer's knowledge base with pgvector, added citations and confidence thresholds so agents could trust drafts, then shipped Zendesk and Intercom integrations with a streaming React UI.</p>
+              <div class="arch">
+                <span>Helpdesk</span><i>→</i><span>Ingest workers</span><i>→</i><span>pgvector</span><i>→</i><span>LLM + citations</span>
+              </div>
+            </div>
+            <div class="case-step reveal">
+              <span class="step-label">The results</span>
+              <div class="metrics">
+                <div><strong data-count="46" data-suffix="%">0</strong><span>Less handle time</span></div>
+                <div><strong data-count="38">0</strong><span>Paying teams at launch</span></div>
+                <div><strong data-count="1.2" data-decimals="1" data-suffix="s">0</strong><span>Median first token</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <span class="eyebrow reveal">05 — Contact</span>
+            <h2 class="contact-title reveal-text">Have a project in mind? <em>Let's build it.</em></h2>
+            <p class="reveal">Tell me a bit about what you're working on. I reply within one business day — usually faster.</p>
+
+            <ul class="contact-list">
+              <li class="reveal"><span>Email</span><a href="mailto:hello@alexrivera.dev" class="link-u">hello@alexrivera.dev</a></li>
+              <li class="reveal"><span>Social</span>
+                <div class="socials">
+                  <a href="#" class="link-u">GitHub</a>
+                  <a href="#" class="link-u">LinkedIn</a>
+                  <a href="#" class="link-u">X / Twitter</a>
+                </div>
+              </li>
+              <li class="reveal"><span>Local time</span><b id="localTime">—</b></li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <input type="text" id="name" name="name" placeholder=" " required autocomplete="name" />
+              <label for="name">Your name</label>
+            </div>
+            <div class="field">
+              <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
+              <label for="email">Email address</label>
+            </div>
+            <fieldset class="chips">
+              <legend>I'm interested in</legend>
+              <label><input type="checkbox" name="interest" value="New product" /><span>New product</span></label>
+              <label><input type="checkbox" name="interest" value="Web app" /><span>Web app</span></label>
+              <label><input type="checkbox" name="interest" value="API / Backend" /><span>API / Backend</span></label>
+              <label><input type="checkbox" name="interest" value="Consulting" /><span>Consulting</span></label>
+            </fieldset>
+            <fieldset class="chips">
+              <legend>Budget</legend>
+              <label><input type="radio" name="budget" value="< $10k" /><span>&lt; $10k</span></label>
+              <label><input type="radio" name="budget" value="$10–30k" /><span>$10–30k</span></label>
+              <label><input type="radio" name="budget" value="$30–60k" /><span>$30–60k</span></label>
+              <label><input type="radio" name="budget" value="$60k+" /><span>$60k+</span></label>
+            </fieldset>
+            <div class="field">
+              <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+              <label for="message">Tell me about your project</label>
+            </div>
+            <input type="text" name="company_site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button type="submit" class="btn btn-accent btn-lg magnetic">
+              <span class="btn-label">Send message</span> <span class="arrow">→</span>
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-big" aria-hidden="true">Sid Naoman</div>
+      <div class="footer-row">
+        <span>© <span id="year"></span> Sid Naoman. Designed &amp; built from scratch.</span>
+        <a href="#top" class="link-u">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
